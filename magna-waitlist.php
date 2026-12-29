@@ -3,7 +3,7 @@
  * Plugin Name:       Magna Waitlist
  * Plugin URI:        https://magnawebworks.com/plugins/waitlist/
  * Description:       A walk-in waitlist for restaurants and service shops. This plugin never sends SMS or email.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Magna WebWorks
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MWWL_VERSION', '1.0.1' );
+define( 'MWWL_VERSION', '1.0.2' );
 define( 'MWWL_FILE', __FILE__ );
 define( 'MWWL_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MWWL_URL', plugin_dir_url( __FILE__ ) );
@@ -59,3 +59,18 @@ function mwwl_desk_admin_redirect() {
 	exit;
 }
 add_action( 'admin_init', 'mwwl_desk_admin_redirect' );
+
+/**
+ * Adds Settings and Upgrade to Pro links on the Plugins screen.
+ *
+ * @param array $links Existing action links.
+ * @return array
+ */
+function mwwl_plugin_action_links( $links ) {
+	if ( mwwl_can_manage() ) {
+		array_unshift( $links, '<a href="' . esc_url( admin_url( 'admin.php?page=mwwl-settings' ) ) . '">' . esc_html__( 'Settings', 'magna-waitlist' ) . '</a>' );
+	}
+	$links[] = '<a href="https://magnawebworks.com/plugins/waitlist/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'magna-waitlist' ) . '<span class="screen-reader-text"> ' . esc_html__( '(opens in a new tab)', 'magna-waitlist' ) . '</span></a>';
+	return $links;
+}
+add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'mwwl_plugin_action_links' );

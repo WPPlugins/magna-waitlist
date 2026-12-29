@@ -233,6 +233,7 @@ function mwwl_render_settings() {
 	wp_nonce_field( 'mwwl_example' );
 	echo '<input type="hidden" name="action" value="mwwl_example">';
 	echo '<p><button class="button" name="do" value="seed">Load example data</button> <button class="button" name="do" value="delete">Remove example data</button></p></form>';
+	echo '<p class="mwwl-pro-line">' . esc_html__( 'Magna Waitlist Pro is a paid add-on from Magna WebWorks. This free plugin is complete on its own.', 'magna-waitlist' ) . ' <a href="https://magnawebworks.com/plugins/waitlist/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'magna-waitlist' ) . '<span class="screen-reader-text"> ' . esc_html__( '(opens in a new tab)', 'magna-waitlist' ) . '</span></a></p>';
 	mwwl_admin_footer();
 }
 

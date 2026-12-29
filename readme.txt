@@ -4,7 +4,7 @@ Tags: waitlist, restaurant, queue, waiting list, walk-in
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -34,6 +34,10 @@ This plugin never sends SMS or email.
 = Privacy and data =
 
 Magna Waitlist does not send any data to other sites and loads no files from other sites. Names, party sizes, optional phone numbers and optional email addresses that guests or staff enter are stored in your own WordPress database. Deleting the plugin removes its tables, settings and roles.
+
+= Magna Waitlist Pro =
+
+Magna Waitlist Pro is a paid add-on from Magna WebWorks. [Learn about Magna Waitlist Pro](https://magnawebworks.com/plugins/waitlist/). This free plugin is complete on its own and does not need Pro.
 
 == Installation ==
 
@@ -72,6 +76,10 @@ Deleting the plugin from the Plugins screen removes the waitlist tables, setting
 4. Style with live preview.
 
 == Changelog ==
+
+= 1.0.2 =
+* Added an Upgrade to Pro link on the Plugins screen and a short Pro line on the Settings screen.
+* Added a Magna Waitlist Pro section to this readme.
 
 = 1.0.1 =
 * Staff desk routes now name their permission checks directly.
