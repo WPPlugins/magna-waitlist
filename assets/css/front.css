@@ -1,0 +1,156 @@
+/* Magna Waitlist public card. System fonts only. 44px targets.
+   Colors and corners come from --mwwl-* variables (see style.php). */
+body.mwwl-has-widget .wp-block-post-title,
+body.mwwl-has-widget .entry-title,
+body.mwwl-has-widget .page-title{display:none!important}
+body.mwwl-has-widget .mwwl-wrap{
+  min-height:calc(100vh - 96px);
+  min-height:calc(100dvh - 96px);
+}
+body.mwwl-has-widget footer.wp-block-template-part,
+body.mwwl-has-widget footer.site-footer,
+body.mwwl-has-widget .site-footer{display:none!important}
+.mwwl-wrap{
+  --ink:var(--mwwl-text,#0E1424);
+  --ink-2:#151c2e;
+  --gold:var(--mwwl-accent,#C9A24B);
+  --gold-2:var(--mwwl-accent,#e0c07a);
+  --ivory:var(--mwwl-bg,#F5F1E8);
+  --paper:var(--mwwl-bg,#fffcf6);
+  --slate:#5B6477;
+  --line:rgba(14,20,36,.12);
+  --danger:#9b3b2e;
+  --ok:#2f6f45;
+  --tap:44px;
+  --radius:var(--mwwl-radius,14px);
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font-family:var(--mwwl-font,var(--sans));
+  color:var(--ink);
+  max-width:440px;
+  margin:24px auto;
+  padding:0 16px calc(36px + 200px + env(safe-area-inset-bottom,0px));
+  -webkit-font-smoothing:antialiased;
+  box-sizing:border-box;
+}
+.mwwl-wrap *,.mwwl-wrap *::before,.mwwl-wrap *::after{box-sizing:border-box}
+.mwwl-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:calc(var(--radius,14px) + 6px);
+  padding:24px 20px 20px;
+  box-shadow:0 10px 30px rgba(14,20,36,.06);
+}
+.mwwl-kicker{
+  margin:0 0 8px;
+  font-size:13px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--gold);
+}
+.mwwl-title{
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:32px;
+  line-height:1.15;
+  margin:0 0 8px;
+  color:var(--ink);
+}
+.mwwl-sub{margin:0 0 22px;color:var(--slate);font-size:15px;line-height:1.5}
+.mwwl-label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--slate);margin:0 0 6px}
+.mwwl-input{
+  min-height:var(--tap);
+  width:100%;
+  border:1px solid var(--line);
+  border-radius:var(--radius,14px);
+  padding:10px 14px;
+  font:inherit;
+  color:var(--ink);
+  background:#fff;
+  margin:0 0 12px;
+}
+.mwwl-input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.mwwl-btn{
+  min-height:var(--tap);
+  min-width:var(--tap);
+  width:100%;
+  border:0;
+  border-radius:var(--radius,14px);
+  background:var(--mwwl-button,var(--gold));
+  color:var(--ink);
+  font:inherit;
+  font-weight:700;
+  cursor:pointer;
+  touch-action:manipulation;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 16px;
+}
+.mwwl-btn[disabled]{opacity:.45}
+.mwwl-btn-ghost{
+  background:transparent;
+  border:1px solid var(--line);
+  color:var(--ink);
+  margin-top:8px;
+}
+.mwwl-err{color:var(--danger);font-size:14px;margin:0 0 12px}
+.mwwl-ok{color:var(--ok)}
+.mwwl-credit{margin:18px 0 0;text-align:center;font-size:12px;color:var(--slate)}
+.mwwl-credit a{color:var(--ink);text-decoration:underline}
+.mwwl-lookup{margin:0 0 8px}
+.mwwl-result{margin-top:8px}
+.mwwl-pass{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius,14px);
+  padding:14px;
+  margin:0 0 12px;
+}
+.mwwl-pass h3{margin:0 0 6px;font-size:16px}
+.mwwl-pass p{margin:0;color:var(--slate);font-size:14px}
+.mwwl-dots{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.mwwl-dot{
+  width:22px;height:22px;border-radius:999px;
+  border:2px solid var(--gold);
+  background:transparent;
+  display:inline-block;
+}
+.mwwl-dot.is-on{background:var(--gold)}
+.mwwl-badge{
+  display:inline-block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:3px 8px;margin:0 0 8px;
+}
+.mwwl-qr{display:block;width:160px;height:160px;margin:12px auto 4px;background:#fff;padding:8px;border-radius:8px}
+.mwwl-code{text-align:center;font-weight:700;letter-spacing:.08em;margin:0 0 8px}
+.mwwl-status-expired,.mwwl-status-cancelled,.mwwl-status-used_up{opacity:.7}
+
+.mwwl-who{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px;color:var(--ink)}
+
+.mwwl-banner{background:rgba(201,162,75,.14);border:1px solid rgba(201,162,75,.4);border-radius:var(--radius,14px);padding:10px 12px;font-size:13px;margin:0 0 16px;color:var(--ink)}
+.mwwl-body{background:#fff;border:1px solid var(--line);border-radius:var(--radius,14px);padding:14px;margin:0 0 16px;white-space:pre-wrap;font-size:14px;line-height:1.55;max-height:220px;overflow:auto}
+.mwwl-form .mwwl-label{margin:12px 0 6px}
+.mwwl-agree{display:flex;gap:10px;align-items:flex-start;margin:14px 0;font-size:14px;line-height:1.4;color:var(--ink)}
+.mwwl-agree input{margin-top:3px;min-width:44px;min-height:44px}
+.mwwl-sig-toggle{display:flex;gap:8px;margin:16px 0 8px}
+.mwwl-chip{
+  min-height:var(--tap);flex:1;border:1px solid var(--line);border-radius:var(--radius,14px);
+  background:#fff;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;touch-action:manipulation;
+}
+.mwwl-chip.is-on{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.mwwl-pad-wrap{margin:0 0 12px}
+.mwwl-pad{display:block;width:100%;height:160px;background:#fff;border:1px solid var(--line);border-radius:var(--radius,14px);touch-action:none}
+.mwwl-minor{display:flex;gap:8px;margin:0 0 8px}
+.mwwl-minor input{flex:1}
+.mwwl-tpl{margin:0 0 14px}
+.mwwl-tpl select{width:100%;min-height:var(--tap);border:1px solid var(--line);border-radius:var(--radius,14px);padding:10px 14px;font:inherit;background:#fff;color:var(--ink)}
+.mwwl-done{text-align:center}
+.mwwl-done .mwwl-code{letter-spacing:.08em;font-weight:700;margin:8px 0}
+
+a.mwwl-btn{text-decoration:none;color:var(--ink)}
+
+.mwwl-balance{font-family:var(--serif,Georgia,serif);font-size:40px;line-height:1.1;margin:8px 0 4px;font-weight:500;color:var(--ink)}
+.mwwl-denoms{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.mwwl-split{border:0;border-top:1px solid var(--line);margin:28px 0}
+.mwwl-done{text-align:center}
+a.mwwl-btn{text-decoration:none;color:var(--ink)}

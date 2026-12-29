@@ -1,0 +1,20 @@
+/* Magna Waitlist wp-admin. */
+#mwwl-admin{max-width:880px}
+#mwwl-admin .mwwl-admin-kicker{margin:8px 0 0;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#C9A24B}
+#mwwl-admin h1{margin-top:4px}
+#mwwl-admin .mwwl-example-badge{
+  display:inline-block;background:#0E1424;color:#F5F1E8;font-size:13px;letter-spacing:.12em;
+  text-transform:uppercase;padding:4px 8px;border-radius:999px;
+}
+#mwwl-admin .mwwl-style-layout{display:grid;grid-template-columns:minmax(260px,1fr) minmax(260px,1fr);gap:28px;align-items:start;max-width:960px}
+@media (max-width:782px){#mwwl-admin .mwwl-style-layout{grid-template-columns:1fr}}
+#mwwl-admin .mwwl-style-fieldset{border:1px solid #c3c4c7;border-radius:8px;padding:12px 16px;margin:0 0 16px}
+#mwwl-admin .mwwl-style-row{display:flex;align-items:center;gap:10px;min-height:44px;margin:0 0 8px}
+#mwwl-admin .mwwl-style-row input[type=color]{width:44px;height:44px;padding:0;border:1px solid #c3c4c7;background:#fff}
+#mwwl-admin .mwwl-style-preview-wrap{position:sticky;top:48px}
+#mwwl-admin #mwwl-style-preview{margin:0;padding:0;max-width:100%}
+#mwwl-admin .mwwl-style-fieldset[data-locked="1"]{opacity:.72}
+#mwwl-admin .mwwl-style-book{margin:12px 0 0}
+#mwwl-admin .mwwl-style-book .mwwl-btn{width:100%}
+
+#mwwl-admin .mwwl-banner-admin{background:#fff4d6;border:1px solid #C9A24B;padding:10px 12px;max-width:42em}
